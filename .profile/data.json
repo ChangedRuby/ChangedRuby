@@ -1,8 +1,8 @@
 {
- "key": "7cb69a26",
+ "key": "ac3ab6cc",
  "stars": 1,
- "contributions": 1145,
- "repos": 21,
+ "contributions": 1143,
+ "repos": 22,
  "followers": 13,
  "languages": [
   [
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   60941
+   106148
   ],
   [
    "C++",
@@ -113,9 +113,13 @@
    {
     "c": 3,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -189,6 +193,15 @@
    "url": "https://github.com/ChangedRuby/midnight-cli",
    "text": "The main control script for the Caelestia dotfiles",
    "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Busca-e-Otimizacao-Meta-heuristica",
+   "url": "https://github.com/ChangedRuby/Busca-e-Otimizacao-Meta-heuristica",
+   "text": "",
+   "fork": false,
    "stars": 0,
    "language": "Python",
    "topics": []
